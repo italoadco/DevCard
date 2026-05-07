@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "DevCard",
+    "slug": "projeto-devcard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "devcard",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true },
+    "android": { "package": "com.italo.devcard" },
+    "ios": { "supportsTablet": true }
+  }
+}
